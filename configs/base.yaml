@@ -1,0 +1,16 @@
+redis:
+  host: "localhost"
+  port: 6379  # Default, can be overridden by env var
+  db: 0
+  socket_timeout: 5
+
+paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  features: "data/features"
+  models: "data/models"
+
+spark:
+  app_name: "GenRec"
+  master: "local[*]"
+  driver_memory: "4g"
